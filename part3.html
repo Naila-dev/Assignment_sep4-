@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Greeting Example</title>
+</head>
+<body>
+
+  <!-- Input field -->
+  <input type="text" id="nameInput" placeholder="Type your name">
+
+  <!-- Where the greeting will appear -->
+  <p id="greeting"></p>
+
+  <script>
+    let input = document.getElementById("nameInput");
+    let greeting = document.getElementById("greeting");
+
+    input.addEventListener("input", function() {
+      greeting.textContent = "Hello, " + input.value;
+      greeting.style.fontSize = "60px"; // large text
+    });
+  </script>
+
+</body>
+</html>
+

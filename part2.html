@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment sep 4|JS</title>
+</head>
+<body>
+    <H1>=,==,=== operations</H1>
+    <script>
+        let car1 = "Toyota";     // string
+let car2 = "Toyota";     // string
+let car3 = new String("Toyota"); // object (different type)
+
+let myCar = car1;  // assigns "Toyota" to myCar
+console.log(myCar); // Toyota
+
+console.log(car1 == car2);   // true → same value, both strings
+console.log(car1 == car3);   // true → JS converts object to string
+
+console.log(car1 === car2);  // true → both are strings with same value
+console.log(car1 === car3);  // false → one is string, the other is object
+
+    </script>
+    <hr>
+    <hr>
+    <h3> This are the different types of get element types</h3>
+    <p id="car">Toyota</p>
+
+<script>
+  let car = document.getElementById("car");
+  console.log(car.innerText); // Toyota
+</script>
+
+<p class="cars">Toyota</p>
+<p class="cars">Honda</p>
+<p class="cars">BMW</p>
+
+<script>
+  let cars = document.getElementsByClassName("cars");
+  console.log(cars[0].innerText); // Toyota
+  console.log(cars[1].innerText); // Honda
+</script>
+
+<p>Toyota</p>
+<p>Honda</p>
+<p>Mercedes</p>
+
+<script>
+  let items = document.getElementsByTagName("p");
+  console.log(items[0].innerText); // Toyota
+  console.log(items[2].innerText); // Mercedes
+</script>
+
+<input type="radio" name="car" value="Toyota">
+<input type="radio" name="car" value="Honda">
+
+<script>
+  let cars2 = document.getElementsByName("car");
+  console.log(cars2[0].value); // Toyota
+</script>
+
+<p class="cars">Toyota</p>
+<p class="cars">Honda</p>
+
+<script>
+  let firstCar = document.querySelector(".cars"); // selects first with class "cars"
+  console.log(firstCar.innerText); // Toyota
+</script>
+
+<p class="cars">Toyota</p>
+<p class="cars">Honda</p>
+
+<script>
+  let allCars = document.querySelectorAll(".cars");
+  console.log(allCars[0].innerText); // Toyota
+  console.log(allCars[1].innerText); // Honda
+</script>
+
+
+</body>
+</html>

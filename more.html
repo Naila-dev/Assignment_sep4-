@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cars Example</title>
+</head>
+<body>
+
+  <h1>My Cars</h1>
+
+  <!-- Empty div where we’ll put the results -->
+  <div id="carList"></div>
+
+  <script>
+    // Array of objects
+    let cars = [
+      { brand: "Toyota", year: 2020 },
+      { brand: "Honda", year: 2021 },
+      { brand: "Mercedes Benz", year: 2022 }
+    ];
+
+    // Get the empty div
+    let carListDiv = document.getElementById("carList");
+
+    // Loop through cars and add each one to the page
+    for (let car of cars) {
+      // Create a <p> element
+      let p = document.createElement("p");
+
+      // Set its text
+      p.textContent = car.brand + " - " + car.year;
+
+      // Add it inside the div
+      carListDiv.appendChild(p);
+    }
+  </script>
+
+</body>
+</html>

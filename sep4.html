@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assign Sep 4 | JS</title>
+</head>
+<body>
+
+    <!-- this is my object and accessing values on my array section -->
+
+    <h1>This is my car sections area</h1>
+            <p id="myCars">I have Toyota Honda and Mercedes Benz</p>
+
+    <script>
+        // Get the text inside the <p> element
+        let carsText = document.getElementById("myCars").innerText;
+
+        // Split the text into words
+        let carNames = carsText.split(" "); 
+
+        // Just grab the actual car names manually
+        let cars = [
+            { brand: "Toyota", year: 2020 },
+            { brand: "Honda", year: 2021 },
+            { brand: "Mercedes Benz", year: 2022 }
+        ];
+
+        // Loop through the array and print to console
+        for (let i = 0; i < cars.length; i++) {
+            console.log(cars[i].brand + " - " + cars[i].year);
+        }
+    </script>   
+        <!--if else  -->
+     <h1>If Else Example</h1>
+
+  <script>
+    let age = 18;
+
+    if (age >= 18) {
+      console.log("You are an adult.");
+    } else {
+      console.log("You are a minor.");
+    }
+  </script>
+
+
+  <!-- else if condition statement -->
+  <h1>Else If Example</h1>
+
+  <script>
+
+    let score1 = 75;
+
+    if (score1 >= 90) {
+      console.log("Grade A");
+    } else if (score1 >= 70) {
+      console.log("Grade B");
+    } else if (score1 >= 50) {
+      console.log("Grade C");
+    } else {
+      console.log("Grade F");
+    }
+  </script>
+
+<!-- this is the while loop statement -->
+    <h1>While Loop Example</h1>
+  <div id="output"></div>
+
+  <script>
+    let carsWhile = ["Toyota", "Honda", "Mercedes Benz"];
+    let i = 0;
+    let result = "";
+
+    while (i < carsWhile.length) { // runs while there are cars left
+      result += "Car: " + carsWhile[i] + "<br>";
+      i++;
+    }
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+
+    <!-- this is the do---while statement -->
+   <h1>Do While Loop Example</h1>
+   <div id="output2"></div>
+
+    <script>
+  let cars2 = ["Toyota", "Honda", "Mercedes Benz"]; 
+  let j = 0; 
+  let result2 = "";
+
+  do {
+    result2 += "Car: " + cars2[j] + "<br>";
+    j++;
+  } while (j < cars2.length); // loop until end of array
+
+  document.getElementById("output2").innerHTML = result2;
+  </script>
+
+</body>
+</html>
+
